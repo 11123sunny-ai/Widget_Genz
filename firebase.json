@@ -1,0 +1,22 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "widget-genz",
+          "appId": "1:299917887185:android:5c5920f8ca8df1d4eba7f0",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "widget-genz",
+          "configurations": {
+            "android": "1:299917887185:android:5c5920f8ca8df1d4eba7f0",
+            "web": "1:299917887185:web:44b47bd5494c63d3eba7f0"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "299917887185",
+    "project_id": "widget-genz",
+    "storage_bucket": "widget-genz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299917887185:android:5c5920f8ca8df1d4eba7f0",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxgNxZ1Ei55WBXiQLBH5-eOJ8BBpHOCh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
